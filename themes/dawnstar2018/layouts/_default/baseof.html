@@ -2,8 +2,9 @@
 <html lang="{{ $.Site.Language.Locale | default "en" }}">
   <head>
     <meta charset="utf-8">
-    {{/* Opt out of Safari 27.3+ Adaptive Dark Mode: this theme is light-only */}}
-    <meta name="color-scheme" content="light only">
+    {{/* The theme supports both schemes; declaring this opts out of
+         Safari 27.3+ Adaptive Dark Mode restyling. */}}
+    <meta name="color-scheme" content="light dark">
     {{/* NOTE: the Site's title, and if there is a page title, that is set too */}}
     <title>{{ block "title" . }}{{ .Site.Title }} {{ with .Params.Title }} | {{ . }}{{ end }}{{ end }}</title>
     <meta name="HandheldFriendly" content="True">

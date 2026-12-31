@@ -1,6 +1,38 @@
+:root {
+  color-scheme: light dark;
+
+  --bg: hsl(55deg 100% 85% / 30%);
+  --text: hsl(0deg 0% 20%);
+  --link: hsl(211deg 100% 51%);
+  --link-hover: hsl(31deg 100% 51%);
+  --muted: hsl(0deg 0% 45%);
+  --rule: hsl(0deg 0% 50%);
+  --code-bg: #222;
+  --code-text: #ddd;
+  --pagination-bg: white;
+  --pagination-text: #333;
+  --pagination-border: #ddd;
+  --pagination-active-bg: #ddd;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: hsl(215deg 16% 10%);
+    --text: hsl(0deg 0% 82%);
+    --link: hsl(211deg 100% 66%);
+    --link-hover: hsl(31deg 100% 63%);
+    --muted: hsl(0deg 0% 60%);
+    --rule: hsl(0deg 0% 42%);
+    --pagination-bg: hsl(215deg 16% 15%);
+    --pagination-text: hsl(0deg 0% 82%);
+    --pagination-border: hsl(215deg 12% 28%);
+    --pagination-active-bg: hsl(215deg 12% 28%);
+  }
+}
+
 html {
-  background-color: hsl(55deg 100% 85% / 30%);
-  color: hsl(0deg 0% 20%);
+  background-color: var(--bg);
+  color: var(--text);
   font-family: 'Hanken Grotesk', sans-serif;
   font-size: 16px;
   letter-spacing: -0.012em;
@@ -18,11 +50,11 @@ h6 {
 
 a,
 a:link {
-  color: hsl(211deg 100% 51%);
+  color: var(--link);
 }
 
 a:hover {
-  color: hsl(31deg 100% 51%);
+  color: var(--link-hover);
 }
 
 img {

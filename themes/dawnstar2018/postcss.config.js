@@ -35,6 +35,11 @@ module.exports = {
         autoprefixer: {
           grid: true,
         },
+        // Keep var() intact (with static fallbacks): resolving custom
+        // properties would erase the prefers-color-scheme dark overrides.
+        'custom-properties': {
+          preserve: true,
+        },
       },
     }),
     ...(process.env.HUGO_ENVIRONMENT === 'production' ? [purgecss] : []),
