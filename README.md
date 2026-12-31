@@ -20,7 +20,8 @@ mise exec -- npm ci
 ```
 
 With mise activated in your shell, `hugo`, `node`, and `npm` use the project
-versions automatically. Otherwise, prefix the commands below with `mise exec --`.
+versions automatically. Otherwise, prefix the commands below with
+`mise exec --`.
 
 Install scripts for `fsevents` are explicitly denied in `package.json`: the
 macOS dependency ships its native binary. Review this policy if a future version
@@ -32,7 +33,8 @@ changes its packaging.
 
 ### Preview changes locally
 
-`hugo serve` and open http://localhost:1313 in your browser.
+`hugo serve -D` and open http://localhost:1313 in your browser. `-D` renders
+drafts — new posts start as `draft: true`.
 
 ### Build for production
 
@@ -41,3 +43,16 @@ HUGO_ENVIRONMENT=production hugo
 ```
 
 This also runs PurgeCSS against Hugo's generated selector statistics.
+
+### Theme CSS
+
+Colors are design tokens on `:root` in
+`themes/dawnstar2018/assets/styles/_globals.css`; dark mode is a
+`prefers-color-scheme: dark` override of the same tokens. Lint after editing:
+
+```sh
+npx stylelint "themes/dawnstar2018/assets/styles/**/*.css"
+```
+
+Class names must be kebab-case or BEM (`block__element--modifier`). Format
+Markdown and config files with `npx prettier --write <path>`.
