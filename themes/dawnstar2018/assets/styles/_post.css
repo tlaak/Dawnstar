@@ -8,7 +8,7 @@
   flex-direction: column;
   margin: 1rem 0 1.5rem;
   padding-left: 1rem;
-  border-left: 4px solid hsl(211, 100%, 51%);
+  border-left: 4px solid hsl(211deg 100% 51%);
 }
 
 .post__content p {
@@ -31,7 +31,7 @@
   font-size: 0.8rem;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: hsl(0, 0%, 45%);
+  color: hsl(0deg 0% 45%);
 }
 
 .post__full-post-link {

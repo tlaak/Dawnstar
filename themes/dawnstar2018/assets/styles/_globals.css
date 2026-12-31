@@ -1,6 +1,6 @@
 html {
-  background-color: hsla(55, 100%, 85%, 0.3);
-  color: hsl(0, 0%, 20%);
+  background-color: hsl(55deg 100% 85% / 30%);
+  color: hsl(0deg 0% 20%);
   font-family: 'Hanken Grotesk', sans-serif;
   font-size: 16px;
   letter-spacing: -0.012em;
@@ -12,17 +12,17 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: 'Alkatra', sans-serif;
+  font-family: Alkatra, sans-serif;
   letter-spacing: normal;
 }
 
 a,
 a:link {
-  color: hsl(211, 100%, 51%);
+  color: hsl(211deg 100% 51%);
 }
 
 a:hover {
-  color: hsl(31, 100%, 51%);
+  color: hsl(31deg 100% 51%);
 }
 
 img {
